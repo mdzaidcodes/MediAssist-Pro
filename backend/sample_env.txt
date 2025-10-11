@@ -1,0 +1,39 @@
+# MediAssist Pro - Sample Environment Configuration
+# Copy this file to .env and fill in the values
+
+# PostgreSQL database connection URL
+# Format: postgresql://username:password@host:port/database_name
+# For local PostgreSQL without password: postgresql://postgres:@localhost:5432/mediassist_db
+# For local PostgreSQL with password: postgresql://postgres:your_password@localhost:5432/mediassist_db
+# The database will be created automatically if it doesn't exist
+DATABASE_URL=
+
+# Ollama API endpoint (local installation)
+# Default: http://localhost:11434
+OLLAMA_BASE_URL=
+
+# Text generation model for diagnosis and conversations
+# Recommended: llama3:8b (run: ollama pull llama3:8b)
+OLLAMA_MODEL=
+
+# Vision model for medical image analysis (X-rays, MRIs, CT scans)
+# Recommended: llava:7b (run: ollama pull llava:7b)
+VISION_MODEL=
+
+# JWT secret key for token signing (MUST be unique in production)
+# Generate with: python -c "import secrets; print(secrets.token_hex(32))"
+# Or: openssl rand -hex 32
+SECRET_KEY=
+
+# JWT algorithm (don't change unless you know what you're doing)
+# Default: HS256
+ALGORITHM=
+
+# Token expiration time in minutes
+# 1440 = 24 hours, 10080 = 7 days (default), 43200 = 30 days
+ACCESS_TOKEN_EXPIRE_MINUTES=
+
+# Directory for uploaded medical documents (relative to backend folder)
+# Default: uploads
+UPLOAD_DIR=
+

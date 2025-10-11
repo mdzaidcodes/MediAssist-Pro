@@ -1,0 +1,83 @@
+# Node modules
+node_modules/
+frontend/node_modules/
+
+# Next.js
+.next/
+frontend/.next/
+frontend/out/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+backend/__pycache__/
+
+# Environment variables (keep sample_env.txt in git)
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+frontend/.env
+frontend/.env.local
+backend/.env
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Database files
+*.db
+*.db-shm
+*.db-wal
+*.db-journal
+*.sqlite
+*.sqlite3
+*.sqlite-shm
+*.sqlite-wal
+*.sqlite-journal
+mediassist.db
+backend/mediassist.db
+backend/*.db
+backend/*.sqlite
+backend/*.sqlite3
+
+# PostgreSQL local data (if running locally)
+postgresql/
+pgdata/
+backend/postgresql/
+backend/pgdata/
+
+# Uploads (keep .gitkeep)
+backend/uploads/*
+!backend/uploads/.gitkeep
+backend/static/uploads/
+uploads/*
+!uploads/.gitkeep
+
+# Temporary audio files (keep .gitkeep)
+backend/temp_audio/*
+!backend/temp_audio/.gitkeep
+temp_audio/*
+!temp_audio/.gitkeep
+
+# Python virtual environment
+venv/
+env/
+ENV/
+
